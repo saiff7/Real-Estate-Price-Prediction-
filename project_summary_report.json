@@ -1,0 +1,47 @@
+{
+    "Dataset": {
+        "Original_Size": 2226382,
+        "Cleaned_Size": 1653339,
+        "Features": 10,
+        "Target": "price",
+        "Training_Samples": 1322671,
+        "Testing_Samples": 330668
+    },
+    "Models": [
+        {
+            "Model": "Random Forest",
+            "MAE": 187571.82397718515,
+            "RMSE": 416954.0573992193,
+            "R\u00b2 Score": 0.6343824549801707,
+            "MAPE (%)": 47.03645960602137
+        },
+        {
+            "Model": "XGBoost",
+            "MAE": 189378.2988340545,
+            "RMSE": 414291.2495403629,
+            "R\u00b2 Score": 0.6390374546653274,
+            "MAPE (%)": 48.39937672355327
+        },
+        {
+            "Model": "LightGBM",
+            "MAE": 201533.4653105369,
+            "RMSE": 431225.7752149775,
+            "R\u00b2 Score": 0.608925010131055,
+            "MAPE (%)": 53.89514747520122
+        }
+    ],
+    "Best_Model": {
+        "Name": "XGBoost",
+        "R2_Score": 0.6395936604545174,
+        "MAE": 188726.15344402264,
+        "RMSE": 413971.93659436057,
+        "MAPE": 48.16087928500312
+    },
+    "Key_Insights": {
+        "Average_Price": "$545,118.70",
+        "Median_Price": "$375,000.00",
+        "Most_Important_Feature": "bath",
+        "Top_Price_State": "Virgin Islands",
+        "Clusters_Identified": 4
+    }
+}
