@@ -3,7 +3,7 @@
 **Home prices are hard to estimate from listing details alone. This pipeline cleans 2.2M Realtor.com listings and compares Random Forest, XGBoost and LightGBM. Result: R² 0.84 on 330K held-out properties, with bathrooms and house size as the strongest predictors.**
 
 Overview
-Developed a production-ready Decision Support System (DSS) for real estate price prediction, demonstrating advanced proficiency in machine learning, data engineering, and business analytics. The system processes 2.2 million U.S. property listings to provide real-time price forecasts with 84% accuracy—exceeding industry benchmarks for real estate valuation.
+Built a decision-support pipeline for real estate price prediction on 2.2 million U.S. property listings. The best model (a tuned Random Forest) explains 84% of the variation in listing price (R² 0.84) on 330K held-out properties. R² measures variance explained, not the share of correct predictions: the typical error is still large (MAE about $189K), so this is a screening tool, not an appraisal.
 
 Technical Architecture
 
@@ -75,7 +75,7 @@ Python 3.8 | Pandas | NumPy | Scikit-learn | XGBoost | LightGBM | Matplotlib/Sea
 
 Impact & Validation
 
-Model performance (83.96% R²) exceeds real estate industry standards (70-85% benchmark range)
+Best model: R² 0.8396 on the held-out test set, MAE $188,726, MAPE 48.1%. Errors are largest on high-priced properties, which the RMSE ($413,971) reflects
 
 Demonstrated CRISP-DM methodology across all 6 phases: Business Understanding → Deployment
 
