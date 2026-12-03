@@ -75,7 +75,7 @@ Python 3.8 | Pandas | NumPy | Scikit-learn | XGBoost | LightGBM | Matplotlib/Sea
 
 Impact & Validation
 
-Best model: R² 0.8396 on the held-out test set, MAE $188,726, MAPE 48.1%. Errors are largest on high-priced properties, which the RMSE ($413,971) reflects
+Best model: R² 0.8396 on the held-out test set, MAE $188,726, MAPE 48.1%. An RMSE ($413,971) more than twice the MAE shows a minority of very large errors
 
 Demonstrated CRISP-DM methodology across all 6 phases: Business Understanding → Deployment
 
