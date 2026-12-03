@@ -1,3 +1,7 @@
+# Real Estate Price Prediction
+
+**Home prices are hard to estimate from listing details alone. This pipeline cleans 2.2M Realtor.com listings and compares Random Forest, XGBoost and LightGBM. Result: R² 0.84 on 330K held-out properties, with bathrooms and house size as the strongest predictors.**
+
 Overview
 Developed a production-ready Decision Support System (DSS) for real estate price prediction, demonstrating advanced proficiency in machine learning, data engineering, and business analytics. The system processes 2.2 million U.S. property listings to provide real-time price forecasts with 84% accuracy—exceeding industry benchmarks for real estate valuation.
 
